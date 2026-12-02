@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "98355645851",
+    "project_id": "safeher-edf35",
+    "storage_bucket": "safeher-edf35.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:98355645851:android:8beda519d9f49c5574e53e",
+        "android_client_info": {
+          "package_name": "com.example.safeher_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJ-1EdwCAqofwlgA5DvgzO1n9tt3WPClk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
